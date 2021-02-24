@@ -1,3 +1,3 @@
 Welcome to the The-Smart-Apples wiki!
 
-# KeyChain API
+# [KeyChainAPI](https://github.com/dcm026/The-Smart-Apples/wiki/KeyChain-API)
